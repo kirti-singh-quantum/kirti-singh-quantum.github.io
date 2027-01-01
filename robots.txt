@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kirti-singh-quantum.github.io/sitemap.xml
